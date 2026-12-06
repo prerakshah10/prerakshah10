@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:142B63,50:3155A4,100:02A3A4&amp;height=240&amp;section=header&amp;text=Prerak%20Shah&amp;fontSize=56&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=BACKEND%20ENGINEERING%20%7C%20APPLIED%20AI%20%7C%20FRAPPE%20%26%20ERPNEXT&amp;descAlignY=61&amp;descSize=15" alt="Prerak Shah — Backend Engineering, Applied AI, Frappe and ERPNext" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Prerak Shah — Backend Engineering, Applied AI, Frappe and ERPNext" width="100%" />
 
 ### I build dependable backends and practical AI products.
 
