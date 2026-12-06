@@ -15,15 +15,13 @@
 
 ## 👋 About me
 
-I’m **Prerak**, a software engineer in Ahmedabad, India. I work across backend and full-stack development, building with **Python, Django, FastAPI, and Frappe/ERPNext**. I also enjoy applying **RAG and Gemini** to make useful AI features out of documents and data.
-
-My background spans firmware, semiconductor data, and product engineering. I hold an **MS in Computer Science from Sacramento State**.
+I’m **Prerak**, an Ahmedabad-based software engineer focused on **enterprise application development**. I design and deliver reliable backend services, REST APIs, and full-stack business applications with **Python, Django, FastAPI, and Frappe/ERPNext**—with an emphasis on maintainability, secure integrations, and workflows that solve operational needs.
 
 <table align="center">
   <tr>
     <td align="center"><strong>8M+</strong><br />semiconductor records analyzed</td>
     <td align="center"><strong>5%</strong><br />fewer production errors</td>
-    <td align="center"><strong>20%</strong><br />less NVMe reset test time</td>
+    <td align="center"><strong>30%</strong><br />faster sprint delivery</td>
   </tr>
 </table>
 
