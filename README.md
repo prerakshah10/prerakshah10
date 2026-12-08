@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Prerak Shah — Backend Engineering, Applied AI, Frappe and ERPNext" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Prerak Shah — Backend Engineering, Applied AI, Django, Frappe and ERPNext" width="100%" />
 
 ### I build dependable backends and practical AI products.
 
